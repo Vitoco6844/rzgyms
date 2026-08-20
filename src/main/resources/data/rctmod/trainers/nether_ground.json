@@ -1,0 +1,178 @@
+﻿{
+  "name": "Clay",
+  "identity": "rzgyms:nether_ground",
+  "ai": {
+    "type": "rct",
+    "data": {
+      "moveBias": 0.98,
+      "statMoveBias": 0.82,
+      "switchBias": 0.45,
+      "itemBias": 0.75,
+      "maxSelectMargin": 0.14
+    }
+  },
+  "battleFormat": "GEN_9_SINGLES",
+  "battleRules": {
+    "maxItemUses": 3,
+    "adjustNPCLevels": false,
+    "adjustPlayerLevels": false,
+    "healPlayers": false
+  },
+  "team": [
+    {
+      "species": "gastrodon",
+      "level": 58,
+      "nature": "bold",
+      "ability": "stormdrain",
+      "moveset": [
+        "earthpower",
+        "scald",
+        "icebeam",
+        "recover"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 252,
+        "spa": 6,
+        "spd": 0,
+        "spe": 0
+      },
+      "heldItem": [
+        "leftovers"
+      ]
+    },
+    {
+      "species": "greattusk",
+      "level": 60,
+      "nature": "jolly",
+      "ability": "protosynthesis",
+      "moveset": [
+        "earthquake",
+        "closecombat",
+        "icepunch",
+        "stoneedge"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "mega_showdown:booster_energy"
+      ]
+    },
+    {
+      "species": "krookodile",
+      "level": 60,
+      "nature": "jolly",
+      "ability": "moxie",
+      "moveset": [
+        "earthquake",
+        "crunch",
+        "knockoff",
+        "outrage"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "black_glasses"
+      ]
+    },
+    {
+      "species": "garchomp",
+      "level": 62,
+      "nature": "jolly",
+      "ability": "roughskin",
+      "moveset": [
+        "earthquake",
+        "dragonclaw",
+        "poisonjab",
+        "swordsdance"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "rocky_helmet"
+      ]
+    },
+    {
+      "species": "excadrill",
+      "level": 64,
+      "nature": "jolly",
+      "ability": "moldbreaker",
+      "moveset": [
+        "drillrun",
+        "ironhead",
+        "earthquake",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "zamega:excadrite"
+      ]
+    }
+  ]
+}

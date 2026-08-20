@@ -1,0 +1,178 @@
+﻿{
+  "name": "Blaine",
+  "identity": "rzgyms:nether_fire",
+  "ai": {
+    "type": "rct",
+    "data": {
+      "moveBias": 0.98,
+      "statMoveBias": 0.82,
+      "switchBias": 0.45,
+      "itemBias": 0.75,
+      "maxSelectMargin": 0.14
+    }
+  },
+  "battleFormat": "GEN_9_SINGLES",
+  "battleRules": {
+    "maxItemUses": 3,
+    "adjustNPCLevels": false,
+    "adjustPlayerLevels": false,
+    "healPlayers": false
+  },
+  "team": [
+    {
+      "species": "arcanine",
+      "level": 58,
+      "nature": "jolly",
+      "ability": "intimidate",
+      "moveset": [
+        "flareblitz",
+        "extremespeed",
+        "wildcharge",
+        "closecombat"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "choice_band"
+      ]
+    },
+    {
+      "species": "chandelure",
+      "level": 60,
+      "nature": "timid",
+      "ability": "infiltrator",
+      "moveset": [
+        "shadowball",
+        "flamethrower",
+        "energyball",
+        "psychic"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "choice_specs"
+      ]
+    },
+    {
+      "species": "houndoom",
+      "level": 60,
+      "nature": "timid",
+      "ability": "flashfire",
+      "moveset": [
+        "nastyplot",
+        "darkpulse",
+        "flamethrower",
+        "sludgebomb"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "life_orb"
+      ]
+    },
+    {
+      "species": "volcarona",
+      "level": 62,
+      "nature": "timid",
+      "ability": "flamebody",
+      "moveset": [
+        "quiverdance",
+        "fierydance",
+        "bugbuzz",
+        "gigadrain"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "leftovers"
+      ]
+    },
+    {
+      "species": "delphox",
+      "level": 64,
+      "nature": "timid",
+      "ability": "magician",
+      "moveset": [
+        "mysticalfire",
+        "psyshock",
+        "fireblast",
+        "calmmind"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "zamega:delphoxite"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+﻿{
+  "name": "Grusha",
+  "identity": "rzgyms:end_ice",
+  "ai": {
+    "type": "rct",
+    "data": {
+      "moveBias": 0.99,
+      "statMoveBias": 0.85,
+      "switchBias": 0.5,
+      "itemBias": 0.8,
+      "maxSelectMargin": 0.12
+    }
+  },
+  "battleFormat": "GEN_9_DOUBLES",
+  "battleRules": {
+    "maxItemUses": 3,
+    "adjustNPCLevels": false,
+    "adjustPlayerLevels": false,
+    "healPlayers": false
+  },
+  "team": [
+    {
+      "species": "ninetales",
+      "level": 76,
+      "nature": "timid",
+      "ability": "snowwarning",
+      "moveset": [
+        "blizzard",
+        "auroraveil",
+        "encore",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 6,
+        "spe": 0
+      },
+      "heldItem": [
+        "light_clay"
+      ],
+      "aspects": [
+        "alolan"
+        ]
+    },
+    {
+      "species": "regice",
+      "level": 78,
+      "nature": "modest",
+      "ability": "clearbody",
+      "moveset": [
+        "blizzard",
+        "focusblast",
+        "thunderbolt",
+        "ancientpower"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 6,
+        "spe": 0
+      },
+      "heldItem": [
+        "assault_vest"
+      ]
+    },
+    {
+      "species": "ironbundle",
+      "level": 78,
+      "nature": "timid",
+      "ability": "quarkdrive",
+      "moveset": [
+        "freezedry",
+        "hydropump",
+        "icywind",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "mega_showdown:booster_energy"
+      ],
+      "shiny": true
+    },
+    {
+      "species": "chienpao",
+      "level": 79,
+      "nature": "jolly",
+      "ability": "swordofruin",
+      "moveset": [
+        "icespinner",
+        "suckerpunch",
+        "sacredsword",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "focus_sash"
+      ]
+    },
+    {
+      "species": "lapras",
+      "level": 80,
+      "nature": "modest",
+      "ability": "waterabsorb",
+      "moveset": [
+        "hydropump",
+        "icywind",
+        "freezedry",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 6,
+        "spe": 0
+      },
+      "heldItem": [
+        "leftovers"
+      ],
+      "aspects": [
+        "gmax"
+      ],
+      "gimmicks": {
+        "gmax": true
+      }
+    },
+    {
+      "species": "baxcalibur",
+      "level": 80,
+      "nature": "jolly",
+      "ability": "thermalexchange",
+      "moveset": [
+        "glaiverush",
+        "iciclecrash",
+        "earthquake",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "zamega:baxcalibrite"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+﻿{
+  "name": "Roark",
+  "identity": "rzgyms:nether_rock",
+  "ai": {
+    "type": "rct",
+    "data": {
+      "moveBias": 0.98,
+      "statMoveBias": 0.8,
+      "switchBias": 0.45,
+      "itemBias": 0.75,
+      "maxSelectMargin": 0.14
+    }
+  },
+  "battleFormat": "GEN_9_SINGLES",
+  "battleRules": {
+    "maxItemUses": 3,
+    "adjustNPCLevels": false,
+    "adjustPlayerLevels": false,
+    "healPlayers": false
+  },
+  "team": [
+    {
+      "species": "golem",
+      "level": 58,
+      "nature": "jolly",
+      "ability": "sturdy",
+      "moveset": [
+        "rockblast",
+        "earthquake",
+        "stealthrock",
+        "explosion"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "rocky_helmet"
+      ]
+    },
+    {
+      "species": "cradily",
+      "level": 60,
+      "nature": "careful",
+      "ability": "stormdrain",
+      "moveset": [
+        "stoneedge",
+        "gigadrain",
+        "recover",
+        "toxic"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 6,
+        "spa": 0,
+        "spd": 252,
+        "spe": 0
+      },
+      "heldItem": [
+        "leftovers"
+      ]
+    },
+    {
+      "species": "tyranitar",
+      "level": 60,
+      "nature": "adamant",
+      "ability": "sandstream",
+      "moveset": [
+        "rockslide",
+        "crunch",
+        "earthquake",
+        "firepunch"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 6
+      },
+      "heldItem": [
+        "smooth_rock"
+      ]
+    },
+    {
+      "species": "rhyperior",
+      "level": 62,
+      "nature": "adamant",
+      "ability": "solidrock",
+      "moveset": [
+        "earthquake",
+        "stoneedge",
+        "megahorn",
+        "icepunch"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 6,
+        "spe": 0
+      },
+      "heldItem": [
+        "assault_vest"
+      ]
+    },
+    {
+      "species": "diancie",
+      "level": 64,
+      "nature": "naive",
+      "ability": "clearbody",
+      "moveset": [
+        "moonblast",
+        "diamondstorm",
+        "earthpower",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 128,
+        "def": 0,
+        "spa": 128,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "mega_showdown:diancite"
+      ]
+    }
+  ]
+}

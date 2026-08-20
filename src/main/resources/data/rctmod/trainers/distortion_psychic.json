@@ -1,0 +1,217 @@
+﻿{
+  "name": "Caitlin",
+  "identity": "rzgyms:distortion_psychic",
+  "ai": {
+    "type": "rct",
+    "data": {
+      "moveBias": 1,
+      "statMoveBias": 0.9,
+      "switchBias": 0.55,
+      "itemBias": 0.85,
+      "maxSelectMargin": 0.08
+    }
+  },
+  "battleFormat": "GEN_9_DOUBLES",
+  "battleRules": {
+    "maxItemUses": 3,
+    "adjustNPCLevels": false,
+    "adjustPlayerLevels": false,
+    "healPlayers": false
+  },
+  "team": [
+    {
+      "species": "indeedee",
+      "gender": "FEMALE",
+      "level": 87,
+      "nature": "bold",
+      "ability": "psychicsurge",
+      "moveset": [
+        "expandingforce",
+        "protect",
+        "helpinghand",
+        "followme"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 252,
+        "spa": 0,
+        "spd": 6,
+        "spe": 0
+      },
+      "heldItem": [
+        "psychic_seed"
+      ],
+      "aspects": [
+        "f"
+      ]
+    },
+    {
+      "species": "armarouge",
+      "level": 88,
+      "nature": "modest",
+      "ability": "flashfire",
+      "moveset": [
+        "armorcannon",
+        "expandingforce",
+        "wideguard",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "life_orb"
+      ]
+    },
+    {
+      "species": "necrozma",
+      "level": 89,
+      "nature": "timid",
+      "ability": "neuroforce",
+      "moveset": [
+        "photongeyser",
+        "heatwave",
+        "dragonpulse",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "mega_showdown:ultranecrozium_z"
+      ],
+      "shiny": true,
+      "aspects": [
+        "ultra-fusion"
+      ]
+    },
+    {
+      "species": "gardevoir",
+      "level": 89,
+      "nature": "timid",
+      "ability": "telepathy",
+      "moveset": [
+        "moonblast",
+        "expandingforce",
+        "thunderbolt",
+        "shadowball"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "choice_specs"
+      ]
+    },
+    {
+      "species": "ironboulder",
+      "level": 90,
+      "nature": "jolly",
+      "ability": "quarkdrive",
+      "moveset": [
+        "mightycleave",
+        "zenheadbutt",
+        "sacredsword",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "mega_showdown:booster_energy"
+      ]
+    },
+    {
+      "species": "mewtwo",
+      "level": 90,
+      "nature": "timid",
+      "ability": "insomnia",
+      "moveset": [
+        "psystrike",
+        "expandingforce",
+        "aurasphere",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "mega_showdown:mewtwonite_y"
+      ]
+    }
+  ]
+}

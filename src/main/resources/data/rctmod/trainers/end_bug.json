@@ -1,0 +1,217 @@
+﻿{
+  "name": "Aaron",
+  "identity": "rzgyms:end_bug",
+  "ai": {
+    "type": "rct",
+    "data": {
+      "moveBias": 0.99,
+      "statMoveBias": 0.85,
+      "switchBias": 0.5,
+      "itemBias": 0.8,
+      "maxSelectMargin": 0.12
+    }
+  },
+  "battleFormat": "GEN_9_DOUBLES",
+  "battleRules": {
+    "maxItemUses": 3,
+    "adjustNPCLevels": false,
+    "adjustPlayerLevels": false,
+    "healPlayers": false
+  },
+  "team": [
+    {
+      "species": "butterfree",
+      "level": 76,
+      "nature": "modest",
+      "ability": "tintedlens",
+      "moveset": [
+        "sleeppowder",
+        "ragepowder",
+        "pollenpuff",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 6,
+        "spa": 252,
+        "spd": 0,
+        "spe": 0
+      },
+      "heldItem": [
+        "focus_sash"
+      ],
+      "aspects": [
+        "gmax"
+      ],
+      "gimmicks": {
+        "gmax": true
+      }
+    },
+    {
+      "species": "genesect",
+      "level": 78,
+      "nature": "timid",
+      "ability": "download",
+      "moveset": [
+        "bugbuzz",
+        "flashcannon",
+        "flamethrower",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "expert_belt"
+      ]
+    },
+    {
+      "species": "pheromosa",
+      "level": 78,
+      "nature": "jolly",
+      "ability": "beastboost",
+      "moveset": [
+        "lunge",
+        "triplekick",
+        "closecombat",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 252,
+        "def": 0,
+        "spa": 6,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "focus_sash"
+      ],
+      "shiny": true
+    },
+    {
+      "species": "buzzwole",
+      "level": 79,
+      "nature": "adamant",
+      "ability": "beastboost",
+      "moveset": [
+        "poweruppunch",
+        "drainpunch",
+        "lunge",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 252,
+        "def": 252,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "heldItem": [
+        "focus_sash"
+      ]
+    },
+    {
+      "species": "ribombee",
+      "level": 80,
+      "nature": "timid",
+      "ability": "shielddust",
+      "moveset": [
+        "lightscreen",
+        "strugglebug",
+        "pollenpuff",
+        "reflect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "light_clay"
+      ]
+    },
+    {
+      "species": "golisopod",
+      "level": 80,
+      "nature": "adamant",
+      "ability": "emergencyexit",
+      "moveset": [
+        "liquidation",
+        "ironhead",
+        "leechlife",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 252,
+        "def": 6,
+        "spa": 0,
+        "spd": 252,
+        "spe": 0
+      },
+      "heldItem": [
+        "zamega:golisopite"
+      ],
+      "shiny": true
+    }
+  ]
+}

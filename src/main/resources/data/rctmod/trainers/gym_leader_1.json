@@ -1,0 +1,116 @@
+﻿{
+  "name": "Korrina",
+  "identity": "rzgyms:gym_leader_1",
+  "ai": {
+    "type": "rct",
+    "data": {
+      "moveBias": 0.95,
+      "statMoveBias": 0.7,
+      "switchBias": 0.25,
+      "itemBias": 0.6,
+      "maxSelectMargin": 0.2
+    }
+  },
+  "battleFormat": "GEN_9_SINGLES",
+  "battleRules": {
+    "maxItemUses": 3,
+    "adjustNPCLevels": false,
+    "adjustPlayerLevels": false,
+    "healPlayers": false
+  },
+  "team": [
+    {
+      "species": "machop",
+      "level": 17,
+      "nature": "adamant",
+      "ability": "guts",
+      "moveset": [
+        "lowkick",
+        "karatechop",
+        "rocksmash",
+        "leer"
+      ],
+      "ivs": {
+        "hp": 12,
+        "atk": 18,
+        "def": 10,
+        "spa": 3,
+        "spd": 16,
+        "spe": 12
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "heldItem": [
+        "oran_berry"
+      ]
+    },
+    {
+      "species": "mankey",
+      "level": 19,
+      "nature": "jolly",
+      "ability": "angerpoint",
+      "moveset": [
+        "scratch",
+        "karatechop",
+        "lowsweep",
+        "screech"
+      ],
+      "ivs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 0,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "heldItem": [
+        "persim_berry"
+      ]
+    },
+    {
+      "species": "hariyama",
+      "level": 20,
+      "nature": "adamant",
+      "ability": "thickfat",
+      "moveset": [
+        "vitalthrow",
+        "armthrust",
+        "rest",
+        "whirlwind"
+      ],
+      "ivs": {
+        "hp": 12,
+        "atk": 18,
+        "def": 10,
+        "spa": 3,
+        "spd": 16,
+        "spe": 12
+      },
+      "evs": {
+        "hp": 39,
+        "atk": 40,
+        "def": 15,
+        "spa": 12,
+        "spd": 24,
+        "spe": 39
+      },
+      "heldItem": [
+        "chesto_berry"
+      ]
+    }
+  ]
+}

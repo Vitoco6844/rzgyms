@@ -1,0 +1,216 @@
+﻿{
+  "name": "Grimsley",
+  "identity": "rzgyms:end_dark",
+  "ai": {
+    "type": "rct",
+    "data": {
+      "moveBias": 0.99,
+      "statMoveBias": 0.85,
+      "switchBias": 0.5,
+      "itemBias": 0.8,
+      "maxSelectMargin": 0.12
+    }
+  },
+  "battleFormat": "GEN_9_DOUBLES",
+  "battleRules": {
+    "maxItemUses": 3,
+    "adjustNPCLevels": false,
+    "adjustPlayerLevels": false,
+    "healPlayers": false
+  },
+  "team": [
+    {
+      "species": "roaringmoon",
+      "level": 76,
+      "nature": "jolly",
+      "ability": "protosynthesis",
+      "moveset": [
+        "crunch",
+        "acrobatics",
+        "tailwind",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "mega_showdown:booster_energy"
+      ],
+      "shiny": true
+    },
+    {
+      "species": "tyranitar",
+      "level": 78,
+      "nature": "adamant",
+      "ability": "sandstream",
+      "moveset": [
+        "rockslide",
+        "crunch",
+        "protect",
+        "icepunch"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 6
+      },
+      "heldItem": [
+        "clear_amulet"
+      ]
+    },
+    {
+      "species": "hydreigon",
+      "level": 78,
+      "nature": "timid",
+      "ability": "levitate",
+      "moveset": [
+        "darkpulse",
+        "heatwave",
+        "earthpower",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "expert_belt"
+      ]
+    },
+    {
+      "species": "incineroar",
+      "level": 79,
+      "nature": "careful",
+      "ability": "intimidate",
+      "moveset": [
+        "fakeout",
+        "flareblitz",
+        "partingshot",
+        "knockoff"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 6,
+        "def": 0,
+        "spa": 0,
+        "spd": 252,
+        "spe": 0
+      },
+      "heldItem": [
+        "sitrus_berry"
+      ]
+    },
+    {
+      "species": "grimmsnarl",
+      "level": 80,
+      "nature": "careful",
+      "ability": "prankster",
+      "moveset": [
+        "reflect",
+        "spiritbreak",
+        "lightscreen",
+        "partingshot"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 6,
+        "def": 0,
+        "spa": 0,
+        "spd": 252,
+        "spe": 0
+      },
+      "heldItem": [
+        "light_clay"
+      ],
+      "aspects": [
+        "gmax"
+      ],
+      "gimmicks": {
+        "gmax": true
+      }
+    },
+    {
+      "species": "darkrai",
+      "level": 80,
+      "nature": "timid",
+      "ability": "baddreams",
+      "moveset": [
+        "darkvoid",
+        "darkpulse",
+        "focusblast",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 6,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "zamega:darkranite"
+      ]
+    }
+  ]
+}

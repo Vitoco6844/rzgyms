@@ -1,0 +1,178 @@
+﻿{
+  "name": "Wallace",
+  "identity": "rzgyms:gym_leader_3",
+  "ai": {
+    "type": "rct",
+    "data": {
+      "moveBias": 0.95,
+      "statMoveBias": 0.72,
+      "switchBias": 0.35,
+      "itemBias": 0.65,
+      "maxSelectMargin": 0.16
+    }
+  },
+  "battleFormat": "GEN_9_SINGLES",
+  "battleRules": {
+    "maxItemUses": 3,
+    "adjustNPCLevels": false,
+    "adjustPlayerLevels": false,
+    "healPlayers": false
+  },
+  "team": [
+    {
+      "species": "floatzel",
+      "level": 37,
+      "nature": "jolly",
+      "ability": "swiftswim",
+      "moveset": [
+        "aquajet",
+        "icefang",
+        "crunch",
+        "whirlpool"
+      ],
+      "ivs": {
+        "hp": 24,
+        "atk": 18,
+        "def": 10,
+        "spa": 3,
+        "spd": 16,
+        "spe": 12
+      },
+      "evs": {
+        "hp": 90,
+        "atk": 65,
+        "def": 15,
+        "spa": 12,
+        "spd": 24,
+        "spe": 39
+      },
+      "heldItem": [
+        "mystic_water"
+      ]
+    },
+    {
+      "species": "quagsire",
+      "level": 38,
+      "nature": "relaxed",
+      "ability": "unaware",
+      "moveset": [
+        "earthquake",
+        "waterfall",
+        "recover",
+        "amnesia"
+      ],
+      "ivs": {
+        "hp": 24,
+        "atk": 18,
+        "def": 10,
+        "spa": 3,
+        "spd": 16,
+        "spe": 12
+      },
+      "evs": {
+        "hp": 90,
+        "atk": 65,
+        "def": 15,
+        "spa": 15,
+        "spd": 24,
+        "spe": 39
+      },
+      "heldItem": [
+        "leftovers"
+      ]
+    },
+    {
+      "species": "gyarados",
+      "level": 39,
+      "nature": "adamant",
+      "ability": "intimidate",
+      "moveset": [
+        "waterfall",
+        "icefang",
+        "dragonrage",
+        "bite"
+      ],
+      "ivs": {
+        "hp": 24,
+        "atk": 18,
+        "def": 10,
+        "spa": 3,
+        "spd": 16,
+        "spe": 12
+      },
+      "evs": {
+        "hp": 90,
+        "atk": 85,
+        "def": 15,
+        "spa": 9,
+        "spd": 24,
+        "spe": 39
+      },
+      "heldItem": [
+        "lum_berry"
+      ]
+    },
+    {
+      "species": "vaporeon",
+      "level": 39,
+      "nature": "modest",
+      "ability": "waterabsorb",
+      "moveset": [
+        "watergun",
+        "scald",
+        "icebeam",
+        "aquaring"
+      ],
+      "ivs": {
+        "hp": 24,
+        "atk": 3,
+        "def": 10,
+        "spa": 18,
+        "spd": 16,
+        "spe": 12
+      },
+      "evs": {
+        "hp": 90,
+        "atk": 15,
+        "def": 15,
+        "spa": 80,
+        "spd": 24,
+        "spe": 39
+      },
+      "heldItem": [
+        "leftovers"
+      ]
+    },
+    {
+      "species": "empoleon",
+      "level": 40,
+      "nature": "rash",
+      "ability": "torrent",
+      "moveset": [
+        "metalclaw",
+        "drillpeck",
+        "hydropump",
+        "icebeam"
+      ],
+      "ivs": {
+        "hp": 24,
+        "atk": 31,
+        "def": 10,
+        "spa": 31,
+        "spd": 31,
+        "spe": 12
+      },
+      "evs": {
+        "hp": 90,
+        "atk": 85,
+        "def": 15,
+        "spa": 90,
+        "spd": 24,
+        "spe": 39
+      },
+      "heldItem": [
+        "scope_lens"
+      ]
+    }
+  ]
+}

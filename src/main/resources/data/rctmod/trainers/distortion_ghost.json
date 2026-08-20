@@ -1,0 +1,216 @@
+﻿{
+  "name": "Shauntal",
+  "identity": "rzgyms:distortion_ghost",
+  "ai": {
+    "type": "rct",
+    "data": {
+      "moveBias": 1,
+      "statMoveBias": 0.9,
+      "switchBias": 0.55,
+      "itemBias": 0.85,
+      "maxSelectMargin": 0.08
+    }
+  },
+  "battleFormat": "GEN_9_DOUBLES",
+  "battleRules": {
+    "maxItemUses": 3,
+    "adjustNPCLevels": false,
+    "adjustPlayerLevels": false,
+    "healPlayers": false
+  },
+  "team": [
+    {
+      "species": "fluttermane",
+      "level": 87,
+      "nature": "timid",
+      "ability": "protosynthesis",
+      "moveset": [
+        "shadowball",
+        "moonblast",
+        "dazzlinggleam",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "mega_showdown:booster_energy"
+      ]
+    },
+    {
+      "species": "lunala",
+      "level": 88,
+      "nature": "modest",
+      "ability": "shadowshield",
+      "moveset": [
+        "moongeistbeam",
+        "wideguard",
+        "tailwind",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 6,
+        "spe": 0
+      },
+      "heldItem": [
+        "leftovers"
+      ],
+      "shiny": true
+    },
+    {
+      "species": "blacephalon",
+      "level": 89,
+      "nature": "timid",
+      "ability": "beastboost",
+      "moveset": [
+        "mindblown",
+        "shadowball",
+        "heatwave",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "mega_showdown:ghostium_z"
+      ]
+    },
+    {
+      "species": "dragapult",
+      "level": 89,
+      "nature": "jolly",
+      "ability": "infiltrator",
+      "moveset": [
+        "uturn",
+        "dragondarts",
+        "phantomforce",
+        "suckerpunch"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 0,
+        "atk": 252,
+        "def": 0,
+        "spa": 6,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "life_orb"
+      ]
+    },
+    {
+      "species": "gengar",
+      "level": 90,
+      "nature": "timid",
+      "ability": "cursedbody",
+      "moveset": [
+        "gmaxterror",
+        "shadowball",
+        "sludgebomb",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "focus_sash"
+      ],
+      "aspects": [
+        "gmax"
+      ],
+      "gimmicks": {
+        "gmax": true
+      }
+    },
+    {
+      "species": "chandelure",
+      "level": 90,
+      "nature": "timid",
+      "ability": "infiltrator",
+      "moveset": [
+        "shadowball",
+        "heatwave",
+        "protect",
+        "energyball"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "zamega:chandelurite"
+      ]
+    }
+  ]
+}

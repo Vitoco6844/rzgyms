@@ -1,0 +1,18 @@
+{
+  "type": "normal",
+  "series": [
+    "rzgyms"
+  ],
+  "biomeTagWhitelist": [
+    "is_nether"
+  ],
+  "requiredDefeats": [
+    [
+      "gym_leader_4"
+    ]
+  ],
+  "spawnWeightFactor": 0,
+  "maxTrainerWins": -1,
+  "maxTrainerDefeats": 1,
+  "battleCooldownTicks": 30
+}

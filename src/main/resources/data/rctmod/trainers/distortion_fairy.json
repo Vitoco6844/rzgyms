@@ -1,0 +1,214 @@
+﻿{
+  "name": "Valerie",
+  "identity": "rzgyms:distortion_fairy",
+  "ai": {
+    "type": "rct",
+    "data": {
+      "moveBias": 1,
+      "statMoveBias": 0.9,
+      "switchBias": 0.55,
+      "itemBias": 0.85,
+      "maxSelectMargin": 0.08
+    }
+  },
+  "battleFormat": "GEN_9_DOUBLES",
+  "battleRules": {
+    "maxItemUses": 3,
+    "adjustNPCLevels": false,
+    "adjustPlayerLevels": false,
+    "healPlayers": false
+  },
+  "team": [
+    {
+      "species": "whimsicott",
+      "level": 87,
+      "nature": "timid",
+      "ability": "prankster",
+      "moveset": [
+        "tailwind",
+        "encore",
+        "taunt",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 0,
+        "spa": 6,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "focus_sash"
+      ]
+    },
+    {
+      "species": "sylveon",
+      "level": 87,
+      "nature": "modest",
+      "ability": "pixilate",
+      "moveset": [
+        "hypervoice",
+        "shadowball",
+        "psyshock",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 6,
+        "spe": 0
+      },
+      "heldItem": [
+        "throat_spray"
+      ]
+    },
+    {
+      "species": "tapukoko",
+      "level": 88,
+      "nature": "timid",
+      "ability": "electricsurge",
+      "moveset": [
+        "naturesmadness",
+        "thunderbolt",
+        "electroweb",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "mega_showdown:tapunium_z"
+      ],
+      "shiny": true
+    },
+    {
+      "species": "ironvaliant",
+      "level": 89,
+      "nature": "jolly",
+      "ability": "quarkdrive",
+      "moveset": [
+        "spiritbreak",
+        "closecombat",
+        "knockoff",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "mega_showdown:booster_energy"
+      ],
+      "shiny": true
+    },
+    {
+      "species": "zacian",
+      "level": 90,
+      "nature": "jolly",
+      "ability": "intrepidsword",
+      "moveset": [
+        "behemothblade",
+        "playrough",
+        "protect",
+        "closecombat"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "mega_showdown:rusted_sword"
+      ],
+      "aspects": [
+        "crowned"
+      ]
+    },
+    {
+      "species": "magearna",
+      "level": 90,
+      "nature": "modest",
+      "ability": "soulheart",
+      "moveset": [
+        "fleurcannon",
+        "flashcannon",
+        "dazzlinggleam",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 6
+      },
+      "heldItem": [
+        "zamega:magearnite"
+      ]
+    }
+  ]
+}

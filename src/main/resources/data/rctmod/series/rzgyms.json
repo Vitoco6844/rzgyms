@@ -1,0 +1,8 @@
+{
+  "title": "Ranzio Gyms",
+  "description": "Ranzio Gyms es una serie de gimnasios basados en una dificultad progresiva, cada gimnasio se especializa en un tipo especifico de Pokemon, ofreciendo a los jugadores desafios unicos y emocionantes. Cada gimnasio esta disenado para poner a prueba las habilidades estrategicas de los entrenadores, con lideres de gimnasio que poseen equipos cuidadosamente seleccionados y tacticas desafiantes. A medida que los jugadores avanzan a traves de la serie, se enfrentaran a oponentes cada vez mas dificiles, lo que les permitira mejorar sus habilidades y estrategias de batalla. Ranzio Gyms es una experiencia emocionante para los fanaticos de Pokemon que buscan un desafio adicional en su aventura.",
+  "difficulty": 9,
+  "initialLevelCap": 20,
+  "relativeLevelCap": 0,
+  "hideTrainerIdentities": false
+}

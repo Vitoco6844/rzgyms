@@ -1,0 +1,209 @@
+﻿{
+  "name": "Norman",
+  "identity": "rzgyms:gym_leader_4",
+  "ai": {
+    "type": "rct",
+    "data": {
+      "moveBias": 0.97,
+      "statMoveBias": 0.75,
+      "switchBias": 0.4,
+      "itemBias": 0.7,
+      "maxSelectMargin": 0.15
+    }
+  },
+  "battleFormat": "GEN_9_DOUBLES",
+  "battleRules": {
+    "maxItemUses": 3,
+    "adjustNPCLevels": false,
+    "adjustPlayerLevels": false,
+    "healPlayers": false
+  },
+  "team": [
+    {
+      "species": "vigoroth",
+      "level": 47,
+      "nature": "adamant",
+      "ability": "vitalspirit",
+      "moveset": [
+        "slash",
+        "bodyslam",
+        "focusenergy",
+        "crunch"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 126,
+        "atk": 126,
+        "def": 30,
+        "spa": 30,
+        "spd": 25,
+        "spe": 25
+      },
+      "heldItem": [
+        "silk_scarf"
+      ]
+    },
+    {
+      "species": "zangoose",
+      "level": 47,
+      "nature": "jolly",
+      "ability": "immunity",
+      "moveset": [
+        "slash",
+        "crushclaw",
+        "closecombat",
+        "quickattack"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 126,
+        "atk": 126,
+        "def": 30,
+        "spa": 30,
+        "spd": 25,
+        "spe": 25
+      },
+      "heldItem": [
+        "choice_band"
+      ]
+    },
+    {
+      "species": "ursaring",
+      "level": 48,
+      "nature": "adamant",
+      "ability": "guts",
+      "moveset": [
+        "slash",
+        "crushclaw",
+        "shadowclaw",
+        "closecombat"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 126,
+        "atk": 126,
+        "def": 30,
+        "spa": 30,
+        "spd": 25,
+        "spe": 25
+      },
+      "heldItem": [
+        "flame_orb"
+      ]
+    },
+    {
+      "species": "porygonz",
+      "level": 49,
+      "nature": "modest",
+      "ability": "download",
+      "moveset": [
+        "triattack",
+        "discharge",
+        "aerialace",
+        "hyperbeam"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 126,
+        "atk": 30,
+        "def": 30,
+        "spa": 126,
+        "spd": 25,
+        "spe": 25
+      },
+      "heldItem": [
+        "wide_lens"
+      ]
+    },
+    {
+      "species": "slaking",
+      "level": 50,
+      "nature": "adamant",
+      "ability": "truant",
+      "moveset": [
+        "return",
+        "yawn",
+        "playrough",
+        "crunch"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 6
+      },
+      "heldItem": [
+        "leftovers"
+      ]
+    },
+    {
+      "species": "kangaskhan",
+      "level": 50,
+      "nature": "adamant",
+      "ability": "parentalbond",
+      "moveset": [
+        "fakeout",
+        "poweruppunch",
+        "suckerpunch",
+        "return"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 252,
+        "def": 6,
+        "spa": 0,
+        "spd": 0,
+        "spe": 0
+      },
+      "heldItem": [
+        "mega_showdown:kangaskhanite"
+      ]
+    }
+  ]
+}

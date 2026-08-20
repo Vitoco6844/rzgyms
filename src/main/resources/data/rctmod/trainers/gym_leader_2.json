@@ -1,0 +1,147 @@
+﻿{
+  "name": "Skyla",
+  "identity": "rzgyms:gym_leader_2",
+  "ai": {
+    "type": "rct",
+    "data": {
+      "moveBias": 0.95,
+      "statMoveBias": 0.7,
+      "switchBias": 0.3,
+      "itemBias": 0.6,
+      "maxSelectMargin": 0.18
+    }
+  },
+  "battleFormat": "GEN_9_SINGLES",
+  "battleRules": {
+    "maxItemUses": 3,
+    "adjustNPCLevels": false,
+    "adjustPlayerLevels": false,
+    "healPlayers": false
+  },
+  "team": [
+    {
+      "species": "staravia",
+      "level": 28,
+      "nature": "jolly",
+      "ability": "intimidate",
+      "moveset": [
+        "wingattack",
+        "quickattack",
+        "doubleteam",
+        "aerialace"
+      ],
+      "ivs": {
+        "hp": 12,
+        "atk": 18,
+        "def": 10,
+        "spa": 3,
+        "spd": 16,
+        "spe": 12
+      },
+      "evs": {
+        "hp": 39,
+        "atk": 40,
+        "def": 15,
+        "spa": 12,
+        "spd": 24,
+        "spe": 39
+      },
+      "heldItem": [
+        "bright_powder"
+      ]
+    },
+    {
+      "species": "pelipper",
+      "level": 29,
+      "nature": "modest",
+      "ability": "drizzle",
+      "moveset": [
+        "watergun",
+        "wingattack",
+        "roost",
+        "raindance"
+      ],
+      "heldItem": [
+        "damp_rock"
+      ],
+      "ivs": {
+        "hp": 12,
+        "atk": 18,
+        "def": 10,
+        "spa": 3,
+        "spd": 16,
+        "spe": 12
+      },
+      "evs": {
+        "hp": 39,
+        "atk": 12,
+        "def": 15,
+        "spa": 40,
+        "spd": 24,
+        "spe": 39
+      }
+    },
+    {
+      "species": "swellow",
+      "level": 31,
+      "nature": "jolly",
+      "ability": "scrappy",
+      "moveset": [
+        "quickattack",
+        "endeavor",
+        "fly",
+        "aerialace"
+      ],
+      "ivs": {
+        "hp": 12,
+        "atk": 18,
+        "def": 10,
+        "spa": 3,
+        "spd": 16,
+        "spe": 12
+      },
+      "evs": {
+        "hp": 39,
+        "atk": 40,
+        "def": 15,
+        "spa": 18,
+        "spd": 24,
+        "spe": 39
+      },
+      "heldItem": [
+        "focus_sash"
+      ]
+    },
+    {
+      "species": "skarmory",
+      "level": 32,
+      "nature": "impish",
+      "ability": "sturdy",
+      "moveset": [
+        "steelwing",
+        "airslash",
+        "spikes",
+        "roost"
+      ],
+      "ivs": {
+        "hp": 24,
+        "atk": 18,
+        "def": 10,
+        "spa": 3,
+        "spd": 16,
+        "spe": 12
+      },
+      "evs": {
+        "hp": 90,
+        "atk": 45,
+        "def": 15,
+        "spa": 40,
+        "spd": 24,
+        "spe": 39
+      },
+      "heldItem": [
+        "rocky_helmet"
+      ]
+    }
+  ]
+}

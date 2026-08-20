@@ -1,0 +1,181 @@
+﻿{
+  "name": "Roxie",
+  "identity": "rzgyms:nether_poison",
+  "ai": {
+    "type": "rct",
+    "data": {
+      "moveBias": 0.98,
+      "statMoveBias": 0.8,
+      "switchBias": 0.45,
+      "itemBias": 0.75,
+      "maxSelectMargin": 0.14
+    }
+  },
+  "battleFormat": "GEN_9_SINGLES",
+  "battleRules": {
+    "maxItemUses": 3,
+    "adjustNPCLevels": false,
+    "adjustPlayerLevels": false,
+    "healPlayers": false
+  },
+  "team": [
+    {
+      "species": "slowbro",
+      "level": 58,
+      "nature": "modest",
+      "ability": "quickdraw",
+      "moveset": [
+        "sludgewave",
+        "psyshock",
+        "flamethrower",
+        "icebeam"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 6,
+        "spa": 252,
+        "spd": 0,
+        "spe": 0
+      },
+      "heldItem": [
+        "quick_claw"
+      ],
+      "aspects": [
+        "galarian"
+      ]
+    },
+    {
+      "species": "fezandipiti",
+      "level": 60,
+      "nature": "jolly",
+      "ability": "toxicchain",
+      "moveset": [
+        "poisonjab",
+        "playrough",
+        "dualwingbeat",
+        "uturn"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "muscle_band"
+      ]
+    },
+    {
+      "species": "sneasler",
+      "level": 60,
+      "nature": "jolly",
+      "ability": "poisontouch",
+      "moveset": [
+        "closecombat",
+        "poisonjab",
+        "direclaw",
+        "uturn"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "poison_barb"
+      ]
+    },
+    {
+      "species": "nidoking",
+      "level": 62,
+      "nature": "timid",
+      "ability": "sheerforce",
+      "moveset": [
+        "earthpower",
+        "sludgewave",
+        "icebeam",
+        "thunderbolt"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "life_orb"
+      ]
+    },
+    {
+      "species": "dragalge",
+      "level": 64,
+      "nature": "modest",
+      "ability": "adaptability",
+      "moveset": [
+        "dragonpulse",
+        "sludgewave",
+        "focusblast",
+        "thunderbolt"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 6,
+        "spe": 0
+      },
+      "heldItem": [
+        "zamega:dragalgite"
+      ]
+    }
+  ]
+}

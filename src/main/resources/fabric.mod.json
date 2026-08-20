@@ -1,0 +1,52 @@
+{
+	"schemaVersion": 1,
+	"id": "rzgyms",
+	"version": "${version}",
+	"name": "RZGyms",
+	"description": "Mod Relacionado a Cobblemon el cual integra gimnasios al juego, gracias a las api del RCTrainer y el Cobblemon API",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/rzgyms/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.ranzio.rzgyms.RZGyms"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*",
+		"cobblemon": ">=1.7.3",
+		"rctapi": ">=0.15.2-beta",
+		"rctmod": ">=0.18.1-beta",
+		"badgebox": "*",
+		"cobbleversebadges": ">=1.3",
+		"chipped": ">=4.0.2",
+		"cobblefurnies": ">=1.2",
+		"cobblegachamachine": ">=1.5.4",
+		"cobbletcg": ">=1.5.0",
+		"mega_showdown": ">=1.8.4",
+		"zamega": ">=1.7.3",
+		"legendarymonuments": ">=8.0",
+		"mcwdoors": ">=1.1.5",
+		"mcwstairs": ">=1.0.2",
+		"mcwfences": ">=1.2.1",
+		"mcwwindows": ">=2.4.2",
+		"balm": ">=21.0.59",
+		"waystones": ">=21.1.34",
+		"cobbledgacha": ">=3.0.3",
+		"bakery": ">=2.1.6",
+		"farm_and_charm": ">=1.1.22",
+		"vinery": ">=1.5.3",
+		"pokeblocks": "*",
+		"geckolib": ">=4.9.2"
+
+	}
+}

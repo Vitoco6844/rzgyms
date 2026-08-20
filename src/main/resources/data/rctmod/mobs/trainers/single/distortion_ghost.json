@@ -1,0 +1,27 @@
+{
+  "type": "normal",
+  "series": [
+    "rzgyms"
+  ],
+  "biomeTagWhitelist": [
+    "rzgyms:distortion_world"
+  ],
+  "requiredDefeats": [
+    [
+      "end_steel"
+    ],
+    [
+      "end_dark"
+    ],
+    [
+      "end_bug"
+    ],
+    [
+      "end_ice"
+    ]
+  ],
+  "spawnWeightFactor": 0,
+  "maxTrainerWins": -1,
+  "maxTrainerDefeats": 1,
+  "battleCooldownTicks": 30
+}

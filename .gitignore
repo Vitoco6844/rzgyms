@@ -1,0 +1,57 @@
+# gradle
+
+.gradle/
+.gradle-tmp/
+build/
+out/
+classes/
+
+# eclipse
+
+*.launch
+
+# idea
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# codex/local agents
+
+.codex/
+.agents/
+
+# vscode
+
+.settings/
+.vscode/
+bin/
+.classpath
+.project
+
+# macos
+
+*.DS_Store
+
+# fabric
+
+run/
+
+# local mod dependencies
+
+libs/*.jar
+
+# java
+
+*.class
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr
+
+# environment/local secrets
+
+.env
+.env.*
+!.env.example

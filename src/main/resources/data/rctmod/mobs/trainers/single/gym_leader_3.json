@@ -1,0 +1,18 @@
+{
+  "type": "normal",
+  "series": [
+    "rzgyms"
+  ],
+  "biomeTagWhitelist": [
+    "is_ocean"
+  ],
+  "requiredDefeats": [
+    [
+      "gym_leader_2"
+    ]
+  ],
+  "spawnWeightFactor": 0,
+  "maxTrainerWins": -1,
+  "maxTrainerDefeats": 1,
+  "battleCooldownTicks": 30
+}

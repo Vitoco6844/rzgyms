@@ -1,0 +1,28 @@
+{
+  "type": "normal",
+  "series": [
+    "rzgyms"
+  ],
+  "biomeTagWhitelist": [
+    "has_structure/end_city",
+    "is_end"
+  ],
+  "requiredDefeats": [
+    [
+      "nether_rock"
+    ],
+    [
+      "nether_fire"
+    ],
+    [
+      "nether_ground"
+    ],
+    [
+      "nether_poison"
+    ]
+  ],
+  "spawnWeightFactor": 0,
+  "maxTrainerWins": -1,
+  "maxTrainerDefeats": 1,
+  "battleCooldownTicks": 30
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "cobbleversebadges:item/hoenn_knuckle_badge"
+  }
+}

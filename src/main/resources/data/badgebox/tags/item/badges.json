@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "rzgyms:gym_1_badge",
+    "rzgyms:gym_2_badge",
+    "rzgyms:gym_3_badge",
+    "rzgyms:gym_4_badge",
+    "rzgyms:nether_champion_badge",
+    "rzgyms:end_champion_badge",
+    "rzgyms:distortion_champion_badge"
+  ]
+}

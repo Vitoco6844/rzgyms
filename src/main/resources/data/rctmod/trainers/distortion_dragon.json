@@ -1,0 +1,223 @@
+﻿{
+  "name": "Drake",
+  "identity": "rzgyms:distortion_dragon",
+  "ai": {
+    "type": "rct",
+    "data": {
+      "moveBias": 1,
+      "statMoveBias": 0.9,
+      "switchBias": 0.55,
+      "itemBias": 0.85,
+      "maxSelectMargin": 0.08
+    }
+  },
+  "battleFormat": "GEN_9_DOUBLES",
+  "battleRules": {
+    "maxItemUses": 3,
+    "adjustNPCLevels": false,
+    "adjustPlayerLevels": false,
+    "healPlayers": false
+  },
+  "team": [
+    {
+      "species": "dialga",
+      "level": 87,
+      "nature": "modest",
+      "ability": "pressure",
+      "moveset": [
+        "dragonpulse",
+        "flashcannon",
+        "protect",
+        "earthpower"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 6
+      },
+      "heldItem": [
+        "mega_showdown:adamant_crystal"
+      ],
+      "aspects": [
+        "origin-forme"
+      ]
+    },
+    {
+      "species": "palkia",
+      "level": 87,
+      "nature": "timid",
+      "ability": "pressure",
+      "moveset": [
+        "spacialrend",
+        "hydropump",
+        "fireblast",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "mega_showdown:lustrous_orb"
+      ],
+      "aspects": [
+        "origin-forme"
+      ]
+    },
+    {
+      "species": "kommoo",
+      "level": 89,
+      "nature": "timid",
+      "ability": "overcoat",
+      "moveset": [
+        "clangingscales",
+        "aurasphere",
+        "flashcannon",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 0,
+        "def": 0,
+        "spa": 252,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "mega_showdown:kommonium_z"
+      ]
+    },
+    {
+      "species": "latias",
+      "level": 89,
+      "nature": "timid",
+      "ability": "levitate",
+      "moveset": [
+        "tailwind",
+        "helpinghand",
+        "mistball",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 0,
+        "spa": 6,
+        "spd": 0,
+        "spe": 252
+      },
+      "heldItem": [
+        "sitrus_berry"
+      ]
+    },
+
+    {
+      "species": "duraludon",
+      "level": 90,
+      "nature": "quiet",
+      "ability": "stalwart",
+      "moveset": [
+        "gmaxdepletion",
+        "flashcannon",
+        "bodypress",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 252,
+        "atk": 0,
+        "def": 6,
+        "spa": 252,
+        "spd": 0,
+        "spe": 0
+      },
+      "heldItem": [
+        "weakness_policy"
+      ],
+      "aspects": [
+        "gmax"
+      ],
+      "gimmicks": {
+        "gmax": true
+      }
+    },
+    {
+      "species": "rayquaza",
+      "level": 90,
+      "nature": "jolly",
+      "ability": "deltastream",
+      "moveset": [
+        "dragonascent",
+        "vcreate",
+        "extremespeed",
+        "protect"
+      ],
+      "ivs": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "evs": {
+        "hp": 6,
+        "atk": 252,
+        "def": 0,
+        "spa": 0,
+        "spd": 0,
+        "spe": 252
+      },
+      "shiny": true,
+      "aspects": [
+        "mega"
+      ]
+    }
+  ]
+}
